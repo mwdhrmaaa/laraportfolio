@@ -416,7 +416,7 @@ html {
         animation-play-state: paused;
     }
 
-    .project-card {
+    .project-grid .project-card {
         position: absolute;
         top: 50%;
         left: 50%;
@@ -443,7 +443,7 @@ html {
     }
     
     /* Fix hover to not break orbit */
-    .project-card:hover {
+    .project-grid .project-card:hover {
         transform: rotate(var(--angle)) translate(400px) rotate(calc(-1 * var(--angle))) scale(1.05);
         z-index: 10;
         background: linear-gradient(180deg, rgba(80, 25, 25, 0.9) 0%, rgba(30, 10, 10, 0.95) 100%);
@@ -451,25 +451,25 @@ html {
     }
 
     /* Distribute 6 items */
-    .project-card:nth-child(1) { --angle: 0deg; }
-    .project-card:nth-child(2) { --angle: 60deg; }
-    .project-card:nth-child(3) { --angle: 120deg; }
-    .project-card:nth-child(4) { --angle: 180deg; }
-    .project-card:nth-child(5) { --angle: 240deg; }
-    .project-card:nth-child(6) { --angle: 300deg; }
+    .project-grid .project-card:nth-child(1) { --angle: 0deg; }
+    .project-grid .project-card:nth-child(2) { --angle: 60deg; }
+    .project-grid .project-card:nth-child(3) { --angle: 120deg; }
+    .project-grid .project-card:nth-child(4) { --angle: 180deg; }
+    .project-grid .project-card:nth-child(5) { --angle: 240deg; }
+    .project-grid .project-card:nth-child(6) { --angle: 300deg; }
 
     /* Content adjustments */
-    .project-card h3 {
+    .project-grid .project-card h3 {
         font-size: 1.1rem;
     }
-    .project-card p {
+    .project-grid .project-card p {
         font-size: 0.9rem;
         display: -webkit-box;
         -webkit-line-clamp: 2;
         -webkit-box-orient: vertical;
         overflow: hidden;
     }
-    .project-tags {
+    .project-grid .project-tags {
         justify-content: center;
     }
 }
