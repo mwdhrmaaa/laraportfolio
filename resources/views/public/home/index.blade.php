@@ -157,7 +157,7 @@
         <h2 class="section-title">Hubungi Saya</h2>
         
         <div style="max-width: 600px;">
-            <div class="project-card" style="padding: var(--spacing-xl);">
+            <div class="project-card">
                 <h3 style="margin-bottom: var(--spacing-lg);">Info Kontak</h3>
                 
                 <div style="display: flex; flex-direction: column; gap: var(--spacing-md);">
