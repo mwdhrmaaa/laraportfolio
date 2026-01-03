@@ -21,7 +21,7 @@
     
     @stack('styles')
 </head>
-<body>
+<body style="background-color: #000000; margin: 0; padding: 0;">
     @yield('content')
     
     @stack('scripts')
