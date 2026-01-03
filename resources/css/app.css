@@ -398,11 +398,34 @@ html {
 
 /* Orbit Animation - Desktop Only */
 @media (min-width: 1280px) {
+    .orbit-container {
+        position: relative;
+        height: 800px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 4rem 0;
+    }
+
+    .orbit-container .section-title {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 20;
+        margin: 0;
+        pointer-events: none;
+        width: 100%;
+        text-align: center;
+        text-shadow: 0 4px 12px rgba(0,0,0,0.8);
+    }
+
     .project-grid {
         display: block;
         width: 800px;
         height: 800px;
-        margin: 4rem auto;
+        /* remove margin as parent centers it */
+        margin: 0;
         position: relative;
         border-radius: 50%;
         animation: orbit-spin 40s linear infinite;
