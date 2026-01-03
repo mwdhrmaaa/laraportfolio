@@ -133,7 +133,7 @@
     <div class="container">
         <h2 class="section-title">Tentang Saya</h2>
         
-        <div style="max-width: 800px;">
+        <div class="project-card" style="max-width: 800px;">
             <p style="font-size: 1.125rem; color: var(--color-text-secondary); line-height: 1.8; margin-bottom: var(--spacing-md);">
                 Saya adalah seorang developer yang passionate dalam menciptakan pengalaman digital yang bermakna. 
                 Dengan pengalaman lebih dari 5 tahun di industri web development, saya fokus pada pembuatan aplikasi 
