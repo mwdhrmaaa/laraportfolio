@@ -25,7 +25,7 @@
 <!-- Hero Section -->
 <section class="section">
     <div class="container">
-        <div style="display: grid; grid-template-columns: 2fr 1fr; gap: var(--spacing-xl); align-items: start;">
+        <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 1.25rem; align-items: start;">
             <!-- Hero Card -->
             <div class="hero-card">
                 <h2>Halo, saya Mahendra.</h2>
