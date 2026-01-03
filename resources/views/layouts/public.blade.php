@@ -21,7 +21,7 @@
     
     @stack('styles')
 </head>
-<body style="background-color: #000000; margin: 0; padding: 0;">
+<body style="background-color: #000000; color: #ffffff; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;">
     @yield('content')
     
     @stack('scripts')
