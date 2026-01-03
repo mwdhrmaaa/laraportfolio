@@ -429,6 +429,8 @@ html {
         position: relative;
         border-radius: 50%;
         animation: orbit-spin 40s linear infinite;
+        /* Prevent blocking clicks in the center and pausing when not hovering a card */
+        pointer-events: none;
     }
 
     /* Pause on hover for better UX */
@@ -463,6 +465,9 @@ html {
         /* Visual tweaks for circle */
         padding: 2rem;
         box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        
+        /* Enable interaction */
+        pointer-events: auto;
     }
     
     /* Fix hover to not break orbit */
