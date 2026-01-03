@@ -11,8 +11,8 @@
     
     /* Color Palette - Clean Dark Theme */
     --color-bg-primary: #000000;
-    --color-bg-secondary: #0a0a0a;
-    --color-bg-card: #1a1a1a;
+    --color-bg-secondary: #000000;
+    --color-bg-card: #000000;
     --color-bg-accent: #5a2e2e;
     
     --color-text-primary: #ffffff;
