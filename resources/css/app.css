@@ -280,7 +280,7 @@ html {
 
 /* Project Card */
 .project-card {
-    background: linear-gradient(180deg, rgba(30, 10, 10, 0.6) 0%, rgba(10, 5, 5, 0.9) 100%);
+    background: #2b0307;
     border: 1px solid rgba(255, 100, 100, 0.15);
     border-radius: 24px;
     padding: 0.625rem;
