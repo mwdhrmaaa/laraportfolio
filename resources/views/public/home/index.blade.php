@@ -59,71 +59,25 @@
         <h2 class="section-title">Proyek Pilihan</h2>
         
         <div class="project-grid">
-            <!-- Project 1 -->
-            <div class="project-card">
-                <h3>Dashboard Analitik</h3>
-                <p>Sistem dashboard real-time untuk visualisasi data operasi dan KPI dengan grafik interaktif.</p>
-                <div class="project-tags">
-                    <span class="tag">React</span>
-                    <span class="tag">D3.js</span>
-                    <span class="tag">Node.js</span>
+            @foreach($projects as $project)
+                <div class="project-card" onclick="window.location='{{ $project->link ?? '#' }}'" style="cursor: pointer;">
+                    <h3>{{ $project->title }}</h3>
+                    <p>{{ $project->description }}</p>
+                    <div class="project-tags">
+                        @if(is_array($project->tags))
+                            @foreach($project->tags as $tag)
+                                <span class="tag">{{ $tag }}</span>
+                            @endforeach
+                        @endif
+                    </div>
                 </div>
-            </div>
-            
-            <!-- Project 2 -->
-            <div class="project-card">
-                <h3>Situs E-commerce</h3>
-                <p>Platform e-commerce responsif dengan alur checkout yang dipercepat dan integrasi payment gateway.</p>
-                <div class="project-tags">
-                    <span class="tag">Next.js</span>
-                    <span class="tag">Stripe</span>
-                    <span class="tag">PostgreSQL</span>
+            @endforeach
+
+            @if($projects->isEmpty())
+                <div style="grid-column: 1/-1; text-align: center; color: var(--color-text-secondary); padding: 4rem;">
+                    <p>New projects coming soon.</p>
                 </div>
-            </div>
-            
-            <!-- Project 3 -->
-            <div class="project-card">
-                <h3>Landing Page Produk</h3>
-                <p>Landing page berkonversi tinggi untuk kampanye produk baru dengan A/B testing terintegrasi.</p>
-                <div class="project-tags">
-                    <span class="tag">HTML</span>
-                    <span class="tag">CSS</span>
-                    <span class="tag">A/B Test</span>
-                </div>
-            </div>
-            
-            <!-- Project 4 -->
-            <div class="project-card">
-                <h3>Aplikasi Task Management</h3>
-                <p>Aplikasi manajemen tugas kolaboratif dengan real-time updates dan notifikasi.</p>
-                <div class="project-tags">
-                    <span class="tag">Laravel</span>
-                    <span class="tag">Vue.js</span>
-                    <span class="tag">WebSocket</span>
-                </div>
-            </div>
-            
-            <!-- Project 5 -->
-            <div class="project-card">
-                <h3>Design System Library</h3>
-                <p>Library komponen UI yang accessible dan customizable untuk mempercepat development.</p>
-                <div class="project-tags">
-                    <span class="tag">TypeScript</span>
-                    <span class="tag">Storybook</span>
-                    <span class="tag">CSS</span>
-                </div>
-            </div>
-            
-            <!-- Project 6 -->
-            <div class="project-card">
-                <h3>Portfolio CMS</h3>
-                <p>Content Management System khusus untuk portfolio dengan drag-and-drop editor.</p>
-                <div class="project-tags">
-                    <span class="tag">Laravel</span>
-                    <span class="tag">Livewire</span>
-                    <span class="tag">SQLite</span>
-                </div>
-            </div>
+            @endif
         </div>
     </div>
 </section>
