@@ -8,7 +8,7 @@
 <header class="header">
     <div class="container header-content">
         <a href="/" class="logo">
-            <img src="/images/profile-red.png" alt="Mahendra" class="logo-image">
+            <img src="/images/profile-red.png" alt="Mahendra" class="logo-image profile-clickable">
             <div class="logo-text">
                 <h1>Mahendra Wira Dharma</h1>
                 <p>Designer • Frontend Developer • Problem Solver</p>
@@ -43,7 +43,7 @@
             
             <!-- Sidebar Card -->
             <div class="sidebar-card">
-                <img src="/images/profile-red.png" alt="Mahendra">
+                <img src="/images/profile-red.png" alt="Mahendra" class="profile-clickable">
                 <h3>Mahendra</h3>
                 <p>Frontend developer & designer</p>
                 <a href="#contact" class="btn">Kirim pesan</a>
@@ -150,6 +150,13 @@
         </div>
     </div>
 </footer>
+<!-- Profile Picture Modal -->
+<div id="ppModal" class="pp-modal">
+    <div class="pp-modal-content">
+        <img id="ppModalImage" src="" alt="Profile Picture" class="pp-modal-image">
+    </div>
+</div>
+
 @endsection
 
 @push('scripts')
@@ -170,6 +177,36 @@
                 });
             }
         });
+    });
+
+    // Profile Picture Modal Logic (WhatsApp Style)
+    const modal = document.getElementById('ppModal');
+    const modalImg = document.getElementById('ppModalImage');
+    const clickableImages = document.querySelectorAll('.profile-clickable');
+
+    clickableImages.forEach(img => {
+        img.addEventListener('click', function() {
+            modal.classList.add('active');
+            modalImg.src = this.src;
+            document.body.style.overflow = 'hidden'; // Prevent scroll
+        });
+    });
+
+    function closeModal() {
+        modal.classList.remove('active');
+        document.body.style.overflow = ''; // Restore scroll
+    }
+
+    modal.addEventListener('click', function(e) {
+        if (e.target === modal || e.target.closest('.pp-modal-content')) {
+            closeModal();
+        }
+    });
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && modal.classList.contains('active')) {
+            closeModal();
+        }
     });
 </script>
 @endpush

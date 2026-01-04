@@ -400,3 +400,54 @@ html {
 }
 
 
+/* Profile Image Modal (WhatsApp Style) */
+.pp-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    z-index: 9999;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.pp-modal.active {
+    display: flex;
+    opacity: 1;
+}
+
+.pp-modal-content {
+    position: relative;
+    max-width: 90%;
+    max-height: 90%;
+    transform: scale(0.8);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.pp-modal.active .pp-modal-content {
+    transform: scale(1);
+}
+
+.pp-modal-image {
+    width: 100%;
+    height: auto;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(139, 69, 69, 0.3);
+    border: 1px solid rgba(255, 100, 100, 0.2);
+}
+
+.profile-clickable {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.profile-clickable:hover {
+    transform: scale(1.05);
+}
