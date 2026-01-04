@@ -8,7 +8,7 @@
 <header class="header">
     <div class="container header-content">
         <a href="/" class="logo">
-            <img src="https://ui-avatars.com/api/?name=MW&background=8b4545&color=fff&size=80" alt="Mahendra" class="logo-image">
+            <img src="/images/profile-red.png" alt="Mahendra" class="logo-image">
             <div class="logo-text">
                 <h1>Mahendra Wira Dharma</h1>
                 <p>Designer • Frontend Developer • Problem Solver</p>
@@ -43,7 +43,7 @@
             
             <!-- Sidebar Card -->
             <div class="sidebar-card">
-                <img src="https://ui-avatars.com/api/?name=Mahendra&background=8b4545&color=fff&size=160" alt="Mahendra">
+                <img src="/images/profile-red.png" alt="Mahendra">
                 <h3>Mahendra</h3>
                 <p>Frontend developer & designer</p>
                 <a href="#contact" class="btn">Kirim pesan</a>
