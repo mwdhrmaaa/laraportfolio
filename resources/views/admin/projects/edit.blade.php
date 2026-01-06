@@ -4,12 +4,13 @@
 
 @section('content')
 <div class="admin-header">
-    <h1 style="font-size: 1.875rem; font-weight: 700;">Edit Project: {{ $project->title }}</h1>
-    <a href="{{ route('admin.projects.index') }}" style="color: var(--color-text-secondary); text-decoration: none;">Back to List</a>
+    <h1 class="admin-page-title">Edit Project: {{ $project->title }}</h1>
+    <a href="{{ route('admin.projects.index') }}" style="color: var(--color-text-secondary); text-decoration: none; font-size: 0.9rem;">Back to List</a>
 </div>
 
 <div class="card" style="max-width: 800px;">
-    <form action="{{ route('admin.projects.update', $project) }}" method="POST">
+    <div class="card-content">
+        <form action="{{ route('admin.projects.update', $project) }}" method="POST">
         @csrf
         @method('PUT')
         
@@ -35,9 +36,11 @@
             <input type="url" name="link" class="form-input" value="{{ old('link', $project->link) }}">
         </div>
         
-        <div style="margin-top: 2rem;">
+        <div style="margin-top: 2rem; display: flex; gap: 1rem; align-items: center;">
             <button type="submit" class="btn-primary" style="width: auto;">Update Project</button>
+            <a href="{{ route('admin.projects.index') }}" style="color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.9rem; font-weight: 500; border: 1px solid rgba(255,255,255,0.1); padding: 0.8rem 1.5rem; border-radius: 50px; transition: all 0.3s ease;">Cancel</a>
         </div>
-    </form>
+        </form>
+    </div>
 </div>
 @endsection
