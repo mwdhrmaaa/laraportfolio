@@ -105,6 +105,7 @@ html {
     height: 40px;
     border-radius: 50%;
     object-fit: cover;
+    transform: scale(1.1); /* Zoom in to fit the circle */
 }
 
 .logo-text h1 {
@@ -228,6 +229,7 @@ html {
     border-radius: 50%;
     object-fit: cover;
     margin-bottom: var(--spacing-md);
+    transform: scale(1.1); /* Zoom in to fit the circle */
 }
 
 .sidebar-card h3 {
